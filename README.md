@@ -2,7 +2,7 @@
 
 | Project information | |
 |---|---|
-| **Author** | Sahithi |
+| **Author** | Sahithi/Nithisa/Ambika|
 | **Domain** | AI Security (SecOps) / Model Forensics |
 | **License** | Open source |
 
