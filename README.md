@@ -15,3 +15,5 @@ The scanner is designed to detect weight-poisoning patterns without requiring pr
 ## Intended Use
 
 Use NeuroFence to inspect self-hosted LLMs as part of model forensics or supply-chain security workflows. It can help security teams assess whether a model may contain a hidden behavior that activates only when a specific, unknown trigger appears.
+
+Use NeuroFence to inspect self-hosted LLMs as part of model forensics or supply-chain security workflows. It can help security teams assess whether a model may contain a hidden behavior that activates only when a specific, unknown trigger appears.
