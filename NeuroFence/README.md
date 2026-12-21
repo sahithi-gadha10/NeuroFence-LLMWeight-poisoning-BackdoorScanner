@@ -74,3 +74,14 @@ NeuroFence/
 
 - [Team Responsibilities](docs/TEAM.md)
 - [Implementation Plan](docs/IMPLEMENTATION_PLAN.md)
+
+## 7. Run the model upload page
+
+From the `NeuroFence` directory, install the Flask dependency and start the application:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m backend.app
+```
+
+Open `http://127.0.0.1:5000/` in your browser. The upload form accepts `.safetensors`, `.pt`, and `.pth` files up to 2 GB and saves them in `uploads/`. The `/upload` endpoint only stores files; it does not load or execute them, and uploading does not start a security scan. In particular, `.pt` and `.pth` files are not deserialized.
