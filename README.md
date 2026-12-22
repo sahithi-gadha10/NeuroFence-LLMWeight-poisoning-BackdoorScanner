@@ -11,6 +11,8 @@
 
 Organizations frequently download open-source AI models from platforms such as Hugging Face. If an attacker secretly modifies a model before sharing it, the model may behave normally during standard testing while producing attacker-controlled or unexpected outputs when given a specific secret trigger (**AI model backdoor attack**).
 
+Organizations frequently download open-source AI models from platforms such as Hugging Face. If an attacker secretly modifies a model before sharing it, the model may behave normally during standard testing while producing attacker-controlled or unexpected outputs when given a specific secret trigger (**AI model backdoor attack**).
+
 NeuroFence acts as a **pre-deployment security inspection system** to evaluate downloaded models before they enter production.
 
 ---
