@@ -16,6 +16,9 @@ Organizations frequently download open-source AI models from platforms such as H
 NeuroFence acts as a **pre-deployment security inspection system** to evaluate downloaded models before they enter production.
 
 ---
+NeuroFence acts as a **pre-deployment security inspection system** to evaluate downloaded models before they enter production.
+
+---
 
 ## 2. How It Works
 
