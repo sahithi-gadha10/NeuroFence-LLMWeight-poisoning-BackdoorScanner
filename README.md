@@ -11,14 +11,12 @@
 
 Organizations frequently download open-source AI models from platforms such as Hugging Face. If an attacker secretly modifies a model before sharing it, the model may behave normally during standard testing while producing attacker-controlled or unexpected outputs when given a specific secret trigger (**AI model backdoor attack**).
 
-Organizations frequently download open-source AI models from platforms such as Hugging Face. If an attacker secretly modifies a model before sharing it, the model may behave normally during standard testing while producing attacker-controlled or unexpected outputs when given a specific secret trigger (**AI model backdoor attack**).
+
 
 NeuroFence acts as a **pre-deployment security inspection system** to evaluate downloaded models before they enter production.
 
 ---
-NeuroFence acts as a **pre-deployment security inspection system** to evaluate downloaded models before they enter production.
 
----
 
 ## 2. How It Works
 
@@ -27,6 +25,9 @@ NeuroFence processes a model through five stages:
 1. **Upload AI Model** – Upload a supported model file (preferably in `.safetensors` format).
 2. **Model & Weight Analysis (Static)** – Extract model metadata and numerical weights, compute statistical distributions, and flag unusual patterns.
 3. **Backdoor Behaviour Testing (Dynamic)** – Run normal prompts alongside controlled trigger prompts and compare responses.
+4. **Risk Assessment** – Combine static weight-analysis findings and behavioural test results into an overall risk score (0–100) and risk level.
+5. **Dashboard & Security Report** – Visualize scan results, inspect findings, and download a PDF security report.
+
 4. **Risk Assessment** – Combine static weight-analysis findings and behavioural test results into an overall risk score (0–100) and risk level.
 5. **Dashboard & Security Report** – Visualize scan results, inspect findings, and download a PDF security report.
 
