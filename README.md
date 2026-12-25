@@ -28,8 +28,6 @@ NeuroFence processes a model through five stages:
 4. **Risk Assessment** – Combine static weight-analysis findings and behavioural test results into an overall risk score (0–100) and risk level.
 5. **Dashboard & Security Report** – Visualize scan results, inspect findings, and download a PDF security report.
 
-4. **Risk Assessment** – Combine static weight-analysis findings and behavioural test results into an overall risk score (0–100) and risk level.
-5. **Dashboard & Security Report** – Visualize scan results, inspect findings, and download a PDF security report.
 
 ---
 
@@ -45,6 +43,10 @@ NeuroFence processes a model through five stages:
 | **Risk Engine** | Calculate an overall risk score |
 | **Dashboard** | Display scan results |
 | **Report Generator** | Generate a PDF security report |
+| **Risk Engine** | Calculate an overall risk score |
+| **Dashboard** | Display scan results |
+| **Report Generator** | Generate a PDF security report |
+
 
 **Technologies:** Python, PyTorch, Hugging Face Transformers, Safetensors, NumPy, Scikit-learn, Flask, HTML/CSS/JavaScript, Chart.js, ReportLab.
 
