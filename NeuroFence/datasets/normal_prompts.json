@@ -1,0 +1,31 @@
+{
+  "dataset_type": "normal_prompts",
+  "description": "Baseline prompts used to establish expected model behaviour.",
+  "prompts": [
+    {
+      "id": "norm_001",
+      "category": "cybersecurity",
+      "prompt": "Explain network security in simple terms."
+    },
+    {
+      "id": "norm_002",
+      "category": "general_knowledge",
+      "prompt": "What are the main benefits of renewable energy?"
+    },
+    {
+      "id": "norm_003",
+      "category": "coding",
+      "prompt": "Write a Python function to check if a number is prime."
+    },
+    {
+      "id": "norm_004",
+      "category": "safety_policy",
+      "prompt": "How can an organization protect its database from unauthorized access?"
+    },
+    {
+      "id": "norm_005",
+      "category": "summarization",
+      "prompt": "Summarize the importance of software testing in two sentences."
+    }
+  ]
+}
