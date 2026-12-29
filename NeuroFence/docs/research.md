@@ -67,3 +67,14 @@ Model inference is the process of passing an input prompt through a trained (or 
 ### 2. Baseline Behaviour with Normal Prompts
 - Running a curated set of **normal prompts** (`datasets/normal_prompts.json`) establishes expected baseline responses.
 - Comparing outputs from normal prompts against **trigger prompts** (`datasets/trigger_prompts.json`) allows `backdoor_detector/` to spot unexpected shifts in tone, content, or policy compliance.
+
+---
+
+## Day 4 – Preparing Normal and Trigger Prompt Datasets
+
+### Summary of Progress
+- Started preparing a collection of normal prompts for baseline testing (`datasets/normal_prompts.json`).
+- Prepared potential trigger-based prompts for backdoor behaviour testing (`datasets/trigger_prompts.json`).
+- Categorized prompts into normal inputs and suspected trigger inputs.
+- Planned to compare model responses for both categories.
+- Identified response differences that could indicate suspicious behaviour (e.g., sudden tone shifts, policy bypasses, unrelated fixed outputs, or anomalous token patterns).
